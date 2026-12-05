@@ -1,0 +1,32 @@
+[
+  {
+    "r": 1,
+    "n": "Chimichurri Parrilla",
+    "p": 42,
+    "c": "hamburgueria"
+  },
+  {
+    "r": 2,
+    "n": "Elevado Conselheiro",
+    "p": 86,
+    "c": "hamburgueria"
+  },
+  {
+    "r": 3,
+    "n": "Z Deli Restaurante",
+    "p": 67,
+    "c": "hamburgueria"
+  },
+  {
+    "r": 4,
+    "n": "Buzina",
+    "p": 33,
+    "c": "hamburgueria"
+  },
+  {
+    "r": 5,
+    "n": "Frank & Charles",
+    "p": 41,
+    "c": "hamburgueria"
+  }
+]
