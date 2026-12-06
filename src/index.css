@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0C0E11;
+  --surface: #16191E;
+  --surface-elevated: #1E2229;
+  --text: #F3F1EA;
+  --text-muted: #A7B0BA;
+  --accent: #E8A838;
+  --accent-soft: #C4A15A;
+  --value-good: #3F9D72;
+  --value-fair: #C4A15A;
+  --value-expensive: #D15D4E;
+  --border: #2A2F38;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3a404a transparent;
+}
